@@ -12,14 +12,14 @@
 - **AI 视频剪辑**：口播、教程、访谈和产品演示。从风格、文案定稿、逐镜素材清单到配音、音效、字幕、背景音乐和平台安全区，一步步做。[打开 SKILL.md](https://github.com/suhao1314/ai-auto-video-editing/blob/main/skills/ai-video-editing/SKILL.md)
 - **创业指导**：接不接单、报价、承诺、当不当生意。[打开 SKILL.md](https://github.com/suhao1314/startup-advisory/blob/main/SKILL.md)
 - **AI 教学**：教别人用 AI 的课次、沙龙和培训。[打开 SKILL.md](https://github.com/suhao1314/ai-teaching/blob/main/SKILL.md)
-- **材料蒸馏**：外部材料变成对某一 Skill 的建议补丁。[打开 SKILL.md](https://github.com/suhao1314/material-distillation/blob/main/SKILL.md)
+- **想法蒸馏**：外部材料变成对某一 Skill 的建议补丁。[打开 SKILL.md](https://github.com/suhao1314/idea-distillation/blob/main/SKILL.md)
 - **微信小程序**：开发、改版、排错、验收和发布。[打开 SKILL.md](https://github.com/suhao1314/wechat-miniprogram-skills/blob/main/skills/launch-wechat-miniprogram/SKILL.md)
 
 ## 本轮新增的 Skill 仓
 
 - **创业指导**：[startup-advisory](https://github.com/suhao1314/startup-advisory) · [打开 SKILL.md](https://github.com/suhao1314/startup-advisory/blob/main/SKILL.md)（内容在 PR 分支，须合并后 main 才有全文）
 - **AI 教学**：[ai-teaching](https://github.com/suhao1314/ai-teaching) · [打开 SKILL.md](https://github.com/suhao1314/ai-teaching/blob/main/SKILL.md)
-- **材料蒸馏**：[material-distillation](https://github.com/suhao1314/material-distillation) · [打开 SKILL.md](https://github.com/suhao1314/material-distillation/blob/main/SKILL.md)（名字此前待确认，现已按此名建仓）
+- **想法蒸馏**：[idea-distillation](https://github.com/suhao1314/idea-distillation) · [打开 SKILL.md](https://github.com/suhao1314/idea-distillation/blob/main/SKILL.md)（曾用仓名 material-distillation，已重命名；旧 URL 重定向）
 
 ## 维护索引和案例
 
