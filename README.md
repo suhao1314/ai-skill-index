@@ -1,24 +1,25 @@
 # AI Skill 索引
 
-只放入口，不复制各 Skill 正文。接到任务时按下表选择，先读匹配的 `SKILL.md`，再按需读它链接的例子和参考资料。无匹配不硬套，打不开就说明缺哪份文件，不声称已读。七个 Skill 保持各自独立仓库。
+只放入口，不复制各 Skill 正文。接到任务时按下表选择，先读匹配的 `SKILL.md`，再按需读它链接的例子和参考资料。无匹配不硬套，打不开就说明缺哪份文件，不声称已读。Skill 各保持独立仓库；调度总图管调用关系。
 
 **一件事要用到几个 Skill 时，先看 [Skill 调度总图](skill调度总图.md)**：谁是主责、要调用谁、传入什么、收回什么。各交付 Skill 共用的「定稿后列清单、缺料先提补法、只用真实素材」规则也只写在那里。
 
 - **想法验证**：判断新产品、服务或功能值不值得做。[打开 SKILL.md](https://github.com/suhao1314/product-idea-validation/blob/main/SKILL.md)
-- **文案撰写**：软文、广告、群公告、公众号和口播。[打开 SKILL.md](https://github.com/suhao1314/chinese-copywriting/blob/main/SKILL.md)
+- **文案撰写**：软文、广告、群公告、公众号和口播；含感觉词（五感与动作）发布前检查。[打开 SKILL.md](https://github.com/suhao1314/chinese-copywriting/blob/main/SKILL.md)
 - **账号运营**：账号定位、选题、平台适配和复盘。[打开 SKILL.md](https://github.com/suhao1314/platform-account-operations/blob/main/SKILL.md)
 - **软件著作权登记**：材料、申报、补正。[打开 SKILL.md](https://github.com/suhao1314/software-copyright-registration/blob/main/skills/software-copyright-registration/SKILL.md)
 - **网站搭建与改版**：官网、H5、管理后台。[打开 SKILL.md](https://github.com/suhao1314/web-product-delivery/blob/main/SKILL.md)
 - **AI 视频剪辑**：口播、教程、访谈和产品演示。从风格、文案定稿、逐镜素材清单到配音、音效、字幕、背景音乐和平台安全区，一步步做。[打开 SKILL.md](https://github.com/suhao1314/ai-auto-video-editing/blob/main/skills/ai-video-editing/SKILL.md)
+- **创业指导**：接不接单、报价、承诺、当不当生意。[打开 SKILL.md](https://github.com/suhao1314/startup-advisory/blob/main/SKILL.md)
+- **AI 教学**：教别人用 AI 的课次、沙龙和培训。[打开 SKILL.md](https://github.com/suhao1314/ai-teaching/blob/main/SKILL.md)
+- **材料蒸馏**：外部材料变成对某一 Skill 的建议补丁。[打开 SKILL.md](https://github.com/suhao1314/material-distillation/blob/main/SKILL.md)
 - **微信小程序**：开发、改版、排错、验收和发布。[打开 SKILL.md](https://github.com/suhao1314/wechat-miniprogram-skills/blob/main/skills/launch-wechat-miniprogram/SKILL.md)
 
-## 还没有独立仓库的 Skill
+## 本轮新增的 Skill 仓
 
-下面三个已在调度总图里写清调用关系，正文还在整理，建仓后再加入口链接：
-
-- **创业指导**：接不接单、报什么价、承诺什么、当不当生意。
-- **AI 教学**：教别人用 AI 的沙龙、小班和培训怎么上。
-- **材料蒸馏**：把外部材料整理成给某个 Skill 的建议补丁。
+- **创业指导**：[startup-advisory](https://github.com/suhao1314/startup-advisory) · [打开 SKILL.md](https://github.com/suhao1314/startup-advisory/blob/main/SKILL.md)（内容在 PR 分支，须合并后 main 才有全文）
+- **AI 教学**：[ai-teaching](https://github.com/suhao1314/ai-teaching) · [打开 SKILL.md](https://github.com/suhao1314/ai-teaching/blob/main/SKILL.md)
+- **材料蒸馏**：[material-distillation](https://github.com/suhao1314/material-distillation) · [打开 SKILL.md](https://github.com/suhao1314/material-distillation/blob/main/SKILL.md)（名字此前待确认，现已按此名建仓）
 
 ## 维护索引和案例
 
