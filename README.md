@@ -14,10 +14,12 @@
 - **AI 教学**：教别人用 AI 的课次、沙龙和培训。[打开 SKILL.md](https://github.com/suhao1314/ai-teaching/blob/main/SKILL.md)
 - **想法蒸馏**：外部材料变成对某一 Skill 的建议补丁。[打开 SKILL.md](https://github.com/suhao1314/idea-distillation/blob/main/SKILL.md)
 - **微信小程序**：开发、改版、排错、验收和发布。[打开 SKILL.md](https://github.com/suhao1314/wechat-miniprogram-skills/blob/main/skills/launch-wechat-miniprogram/SKILL.md)
+- **APP 开发与上架**：iOS、安卓、鸿蒙 App 和电脑小工具，从要不要做、技术选型、后端账号、隐私合规到 App Store、国内安卓商店、Google Play 上架和上线运营。[打开 SKILL.md](https://github.com/suhao1314/app-delivery/blob/main/SKILL.md)
+- **界面质感与动效**：App、小程序、网站共用的界面规范：立体液态玻璃、同心圆角、配色比例、水滴手感、原位缩放、一秒开屏、苹果式简洁排版，按平台标出能做和要降级的。[打开 SKILL.md](https://github.com/suhao1314/interface-craft/blob/main/SKILL.md)
 
 ## 本轮新增的 Skill 仓
 
-- **创业指导**：[startup-advisory](https://github.com/suhao1314/startup-advisory) · [打开 SKILL.md](https://github.com/suhao1314/startup-advisory/blob/main/SKILL.md)（内容在 PR 分支，须合并后 main 才有全文）
+- **创业指导**：[startup-advisory](https://github.com/suhao1314/startup-advisory) · [打开 SKILL.md](https://github.com/suhao1314/startup-advisory/blob/main/SKILL.md)
 - **AI 教学**：[ai-teaching](https://github.com/suhao1314/ai-teaching) · [打开 SKILL.md](https://github.com/suhao1314/ai-teaching/blob/main/SKILL.md)
 - **想法蒸馏**：[idea-distillation](https://github.com/suhao1314/idea-distillation) · [打开 SKILL.md](https://github.com/suhao1314/idea-distillation/blob/main/SKILL.md)（曾用仓名 material-distillation，已重命名；旧 URL 重定向）
 
