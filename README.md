@@ -18,6 +18,7 @@
 - **微信小程序**：开发、改版、排错、验收和发布。[打开 SKILL.md](https://github.com/suhao1314/wechat-miniprogram-skills/blob/main/skills/launch-wechat-miniprogram/SKILL.md)
 - **APP 开发与上架**：要装进手机、过应用商店的 iOS、安卓、鸿蒙 App 和电脑小工具。从要不要做、技术选型、后端账号、签名证书、隐私合规、真机验收、提审门禁与驳回处理，到 App Store、国内安卓商店、Google Play 上架、灰度回滚、强制更新和已上线版本变更。触发词：App、安卓、iOS、鸿蒙、上架、应用商店、被拒、签名、热更新。流程沿用微信小程序 Skill，差别见其对照表；只做微信小程序走上一条，网站和 H5 走网站搭建与改版。[打开 SKILL.md](https://github.com/suhao1314/app-delivery/blob/main/SKILL.md)
 - **界面质感与动效**：App、小程序、网站共用的界面规范：立体液态玻璃、同心圆角、配色比例、水滴手感、原位缩放、一秒开屏、苹果式简洁排版，按平台标出能做和要降级的。[打开 SKILL.md](https://github.com/suhao1314/interface-craft/blob/main/SKILL.md)
+- **视觉设计与去 AI 味**：海报、封面、配图、长图和 AI 生图、改图；给 AI 下视觉指令，交付前查焦点、层级、留白、对比度和真实素材。玻璃和高饱和色按品牌和题材决定。界面质感仍走界面质感与动效，画面上写什么字走文案撰写。[打开 SKILL.md](https://github.com/suhao1314/visual-design-de-ai/blob/main/SKILL.md)
 
 ## 维护索引和案例
 
